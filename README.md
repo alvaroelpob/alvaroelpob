@@ -1,17 +1,16 @@
 # Hi there 👋, I'm Álvaro
 
-I'm a Computer Engineering student at Universitat Rovira i Virgili and a passionate software developer who started building things in 2020 at the age of 13, with a focus on creating practical, scalable, and useful software across full-stack development, desktop applications, automation, bots, and complete systems built from the ground up. Outside coding i am a osu! enjoyer :)
+I'm a Computer Engineering student at Universitat Rovira i Virgili and a software developer. I started building things in 2020, when I was 13. I like making practical, useful software: full-stack apps, desktop tools, automation, bots, and complete systems built from scratch. Outside of coding, I'm an [osu! enjoyer](https://osu.ppy.sh/users/15551216) :)
 
-### <ins>Available for Hire</ins>
+### <ins>Available for hire</ins>
 
 <ins>Whether you need a tailored Discord bot, a professional web, desktop/mobile application or a complete end-to-end system built from scratch, I can help bring your idea to life.</ins><br/>You can contact me trough Discord: `alvaroelpob` or email: `hola@alvaropoblador.dev`
 
 ### Tech Stack
 
 **Languages**  
-Node.js · TypeScript · Rust · C · Java · Kotlin  
+TypeScript · Rust · C · Java · Kotlin  
 
-[![Node.js](https://skillicons.dev/icons?i=nodejs)](https://nodejs.org/)
 [![TypeScript](https://skillicons.dev/icons?i=typescript)](https://www.typescriptlang.org/)
 [![Rust](https://skillicons.dev/icons?i=rust)](https://rust-lang.org/)
 [![C](https://skillicons.dev/icons?i=c)](https://www.c-language.org/)
