@@ -29,4 +29,8 @@ React · Next.js · Tauri · Discord.js · PaperMC/Velocity
 
 ---
 
+<p align="center">
+  <img alt="Contributions in 3D" src="https://raw.githubusercontent.com/alvaroelpob/alvaroelpob/main/profile-3d-contrib/profile-night-green.svg" />
+</p>
+
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=alvaroelpob&langs_count=5&theme=tokyonight)]()
